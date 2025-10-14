@@ -1,0 +1,87 @@
+<div class="alta">
+            <div id="headertitle">
+            <h1>Alta de Productos</h1>
+            <img src="imgs/agregarlogo.png" alt="">
+        </div>
+        <div class="alta-form">
+            <form action="https://postman-echo.com/post" method="post" id="alta-form" onsubmit="agregar(event)">
+                <!-- campo nombre -->
+                <div class="input-group">
+                    <label for="nombre">nombre</label>
+                    <input id="nombre" type="text" name="nombre"  required>
+                    <div class="error-detail"></div>
+                </div>
+
+                <!-- campo precio -->
+                <div class="input-group">
+                    <label for="precio">precio</label>
+                    <input id="precio" type="number" name="precio"  required>
+                    <div class="error-detail"></div>
+                </div>
+
+                <!-- campo stock -->
+                <div class="input-group">
+                    <label for="stock">stock</label>
+                    <input id="stock" type="number" name="stock"  required>
+                    <div class="error-detail"></div>
+                </div>
+
+                <!-- campo marca -->
+                <div class="input-group">
+                    <label for="marca">marca</label>
+                    <input id="marca" type="text" name="marca"  required>
+                    <div class="error-detail"></div>
+                </div>
+
+                <!-- campo categoria -->
+                <div class="input-group">
+                    <label for="categoria">categoría</label>
+                    <select id="categorias" onchange="cambiarCategoria()" name="country"  required>
+                        <option value="0">Seleccione una categoria...</option>
+                        <option value="tecnologia">Tecnologia</option>
+                        <option value="inmuebles">Inmuebles</option>
+                        <option value="herramientas">Herramientas</option>
+                        <option value="electrodomésticos">Electrodomésticos</option>
+                        <option value="deportes-fitness">Deportes y Fitness</option>
+                        <option value="juegos-juguetes">Juegos y Juguetes</option>
+                        <option value="moda">Moda</option>
+                        <option value="mascotas">Mascotas</option>
+                        <option value="Accesorios-auto">Accesorios para vehiculos</option>
+                    </select>
+                </div>
+
+                <!-- campo detalles -->
+                <div class="input-group">
+                    <label for="detalles">detalles</label>
+                    <input id="detalles" type="text" name="detalles"  required>
+                    <div class="error-detail"></div>
+                </div>
+
+                <!-- campo foto -->
+                <div class="input-group">
+                    <label for="foto">foto</label>
+                    <input id="foto" type="text" name="foto"  required>
+                    <div class="error-detail"></div>
+                </div>
+
+                <!-- campo envio -->
+                <div class="input-group">
+                    <input id="envio" type="checkbox" name="envio">
+                    <label for="envio">envío</label>
+                </div>
+                <!-- botón de envío -->
+                 <div id="boton-agregar">
+                    <button onclick="agregar(event), cambiarCategoria()">Agregar</button>
+                 </div>
+            </form>
+        </div>
+        <!-- ------------------------------------------------------------ -->
+        <div id="tabletitle">
+            <h2>Lista de productos disponibles</h2>
+         </div>
+        <div style="overflow: auto;">
+            <table>
+            
+            </table>
+        </div>
+</div>

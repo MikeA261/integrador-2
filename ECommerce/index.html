@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECommerce</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+
+    <link rel="stylesheet" href="css/inicio.css">
+    <link rel="stylesheet" href="css/alta.css">
+    <link rel="stylesheet" href="css/carrito.css">
+    <link rel="stylesheet" href="css/contacto.css">
+    <link rel="stylesheet" href="css/nosotros.css">
+    <link rel="stylesheet" href="css/otros.css">
+
+</head>
+<body>
+    <header>
+        <div id="imagenlogo">
+            <a href="./index.html">
+                <img src="imgs/shopping-bag-logo-icon-design-template-isolated-vector.jpg" alt="">
+            </a>
+        </div>
+        <nav id="headernav">
+                <ul> 
+                    <li> <a href="" id="inicio">Inicio</a> </li>
+                    <li> <a href="" id="alta">Alta</a> </li>
+                    <li> <a href="" id="carrito">Carrito</a> </li>
+                    <li> <a href="" id="contacto">Contacto</a> </li>
+                    <li> <a href="" id="nosotros">Nosotros</a> </li>
+                    <li> <a href="" id="otros">otros</a></li>
+                </ul>
+        </nav>
+        <div id="barra">
+            <div id="barra-busqueda">
+                <form id="busqueda" action="#">
+                    <label for="buscar"><img src="imgs/buscarLogo.png" alt=""></label>
+                    <input type="text" id="buscar" placeholder="Busca productos, marcas y mas..." name="buscar">
+                    <input type="submit" value="Buscar">
+                </form>
+            </div>
+            <div id="boton-carrito">
+                <a href="./carrito.html">
+                    <img id="logo-carrito" src="imgs/carrito-de-compras.png" alt="">
+                    <div></div>
+                </a>
+            </div>
+        </div>
+        <section id="slider">
+            <div class="cajabanner" >
+                <div class="banner activar">
+                    <img src="imgs/Banner1.jpg" alt="banner1">
+                </div>
+                <div class="banner activar">
+                    <img src="imgs/Banner2.png" alt="banner2">
+                </div>
+                <div class="banner activar">
+                    <img src="imgs/banner3.webp" alt="banner3">
+                </div>
+                <div class="banner activar">
+                    <img src="imgs/banner4.webp" alt="banner4">
+                </div>
+            </div>
+        </section>
+        <nav id="botonesbanner">
+            <button class="botonbanner prev" onclick="prevSlide()"><img src="imgs/flechabanner-izq.png" alt="flecha izquierda"></button>
+            <button class="botonbanner next" onclick="nextSlide()"><img src="imgs/flechabanner-der.png" alt="flecha derecha"></button>
+        </nav>
+    </header>
+    <main></main>
+    <footer>
+        <div id="atajos">
+            <h4><a href="../ECommerce/contacto.html">Contactenos!</a></h4>
+            <h4><a href="../ECommerce/nosotros.html">Preguntas?</a></h4>
+            <h4><a href="../ECommerce/alta.html">Agrega tus productos!</a></h4>
+        </div>
+        <div class="redes">
+            <h3>Visitanos en nuestras redes</h3>
+            <img src="../ECommerce/imgs/facebooklogo.png" alt="">
+            <img src="../ECommerce/imgs/intagramlogo.webp" alt="">
+            <img src="../ECommerce/imgs/Xlogo.avif" alt="">
+        </div>
+            <h3 id="copy">Copyright 2025</h3>
+    </footer>
+
+    <script src="js/productos.js"></script>
+
+    <!-- código de las plantillas individuales -->
+    <script src="js/inicio.js"></script>
+    <script src="js/alta.js"></script>
+    <script src="js/carrito.js"></script>
+    <script src="js/contacto.js"></script>
+    <script src="js/nosotros.js"></script>
+    <script src="js/otros.js"></script>
+
+
+    <script src="js/banner.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>

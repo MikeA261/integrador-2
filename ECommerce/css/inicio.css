@@ -1,0 +1,228 @@
+.inicio {
+    height: auto;
+    margin: auto;
+}
+
+.section-cards-header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-cards-header h1 {
+    color: black;
+    font-family: fuente-index;
+}
+
+.section-cards{
+    margin-left: 2%;
+}
+
+.inicio .section-cards .contenedor-grid {
+    height: auto;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+}
+
+
+.inicio .card-container .card{
+    margin: auto;
+    height: 450px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.inicio .card-container .card .descripcion{
+    padding: 2px;
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+
+.inicio .card-container .card .envio{
+    grid-column-start: 1;
+    grid-column-end: 1;
+    font-size: 20px;
+}
+
+.inicio .card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 5px;
+    box-shadow: 2px 2px 10px;
+}
+
+.inicio .card-container .card p{
+    padding-left: 2px;
+}
+
+.inicio .card button{
+    background-color: var(--color--primario);
+    width: 100px;
+    height: 50px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: fuente-index;
+    grid-column-start: 2;
+    grid-column-end: 2;
+}
+
+.card-container a{
+    text-decoration: none;
+}
+
+
+.card-container a .card{
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    width: 60%;
+    margin: 15px;
+    padding: 5%;
+}
+
+.card-container .card:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+
+
+.inicio .card h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: black;
+    margin: 20px;
+}
+
+.inicio .card{
+    background-color:orange;
+    color: black;
+    border-radius: 15px;
+}
+
+
+@media screen and (max-width: 1620px) {
+    .inicio {
+    height: auto;
+    margin: auto;
+    }
+    .inicio .section-cards .contenedor-grid {
+    height: auto;
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+
+    .inicio .card button{
+    background-color: var(--color--primario);
+    width: 100px;
+    height: 50px;
+    font-size: 18px;
+    border-radius: 5px;
+    font-family: fuente-index;
+    grid-column-start: 2;
+    grid-column-end: 2;
+}
+}
+
+
+@media screen and (max-width: 1340px) {
+    .inicio {
+    height: auto;
+    margin: auto;
+}
+
+    .inicio .card-container .card{
+    margin: auto;
+    height: auto;
+}
+
+    .inicio .card-container{
+    padding: 15px;
+}
+
+    .inicio .section-cards .contenedor-grid {
+    height: auto;
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+
+    .inicio .section-cards .contenedor-grid {
+    height: auto;
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+    .section-cards-header h1 {
+    color: black;
+    font-family: fuente-index;
+    font-size: 20px;
+}
+}
+
+@media screen and (max-width: 970px) {
+    .inicio {
+    height: auto;
+    margin: auto;
+}
+
+.inicio .section-cards .contenedor-grid {
+    height: auto;
+    display: flex;
+}
+
+    .inicio .section-cards .contenedor-grid {
+    height: auto;
+    display: grid;
+    grid-template-columns: auto;
+}
+
+.section-cards-header h1 {
+    color: black;
+    font-family: fuente-index;
+    font-size: 15px;
+}
+
+.inicio .card-container{
+    padding: 15px;
+}
+
+.inicio .card-container .card{
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+}
+
+@media screen and (max-width: 420px){
+    .inicio .card-container .card{
+    margin: auto;
+    height: 450px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: auto;
+}
+    .inicio .card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 5px;
+    box-shadow: 2px 2px 10px;
+    grid-column-start: 1;
+    grid-column-end: 1;
+    grid-row-start: 2;
+    grid-row-end: 3;
+    overflow: auto;
+}
+
+    .inicio .card button{
+    background-color: var(--color--primario);
+    width: 100px;
+    height: 50px;
+    font-size: 18px;
+    border-radius: 5px;
+    font-family: fuente-index;
+    grid-column-start: 1;
+    grid-column-end: 1;
+}
+}
